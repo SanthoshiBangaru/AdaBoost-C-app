@@ -1,0 +1,62 @@
+/* Background */
+
+.stApp {
+    background-color: #0f172a;
+}
+
+/* Headers */
+
+h1 {
+    color: #38bdf8;
+    text-align: center;
+}
+
+h2, h3 {
+    color: #22c55e;
+}
+
+/* Metrics */
+
+[data-testid="metric-container"] {
+    background: #1e293b;
+    border-radius: 12px;
+    padding: 15px;
+    border: 1px solid #334155;
+}
+
+/* Tables */
+
+[data-testid="stDataFrame"] {
+    border-radius: 12px;
+}
+
+/* Prediction Box */
+
+.prediction-box {
+    background: linear-gradient(
+        135deg,
+        #2563eb,
+        #22c55e
+    );
+
+    padding: 20px;
+
+    border-radius: 15px;
+
+    text-align: center;
+
+    font-size: 26px;
+
+    color: white;
+
+    font-weight: bold;
+}
+
+/* Buttons */
+
+.stButton > button {
+    width: 100%;
+    border-radius: 10px;
+    height: 3rem;
+    font-weight: bold;
+}
